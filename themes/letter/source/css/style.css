@@ -82,8 +82,15 @@ a:hover { text-decoration-color: var(--ink); }
   letter-spacing: 0.04em;
 }
 .site-header .site-title a { text-decoration: none; }
+.site-header .site-subtitle {
+  margin: .3rem 0 0;
+  font-size: .85rem;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  line-height: 1.5;
+}
 .site-header .site-nav {
-  margin-top: .75rem;
+  margin-top: .85rem;
   font-size: .95rem;
   color: var(--muted);
 }
